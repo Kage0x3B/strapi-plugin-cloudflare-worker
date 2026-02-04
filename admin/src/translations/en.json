@@ -1,0 +1,21 @@
+{
+  "cloudflare-build.plugin.name": "Cloudflare Build",
+  "cloudflare-build.page.title": "Cloudflare Build Deployments",
+  "cloudflare-build.page.subtitle": "Trigger deployments for your Cloudflare Workers and Pages",
+  "cloudflare-build.table.name": "Name",
+  "cloudflare-build.table.type": "Type",
+  "cloudflare-build.table.branch": "Branch",
+  "cloudflare-build.table.actions": "Actions",
+  "cloudflare-build.type.worker": "Worker",
+  "cloudflare-build.type.pages": "Pages",
+  "cloudflare-build.button.deploy": "Deploy",
+  "cloudflare-build.button.cancel": "Cancel",
+  "cloudflare-build.button.confirm": "Confirm",
+  "cloudflare-build.dialog.title": "Confirm Deployment",
+  "cloudflare-build.dialog.body": "Are you sure you want to trigger a deployment for {name}?",
+  "cloudflare-build.alert.success": "Deployment triggered successfully",
+  "cloudflare-build.alert.error": "Failed to trigger deployment",
+  "cloudflare-build.loading": "Loading...",
+  "cloudflare-build.no-instances": "No instances configured",
+  "cloudflare-build.branch.default": "default"
+}
