@@ -19,9 +19,9 @@ const bootstrap = async ({ strapi }: { strapi: Strapi }) => {
   const actions = [
     {
       section: 'plugins',
-      displayName: 'Trigger Cloudflare Build deployment',
+      displayName: 'Trigger Cloudflare deployment',
       uid: 'trigger',
-      pluginName: 'cloudflare-build',
+      pluginName: 'cloudflare-deploy',
     },
   ];
 

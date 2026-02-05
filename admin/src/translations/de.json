@@ -1,0 +1,21 @@
+{
+  "cloudflare-deploy.plugin.name": "Cloudflare Deploy",
+  "cloudflare-deploy.page.title": "Cloudflare Deployments",
+  "cloudflare-deploy.page.subtitle": "Deployments für Cloudflare Workers und Pages auslösen",
+  "cloudflare-deploy.table.name": "Name",
+  "cloudflare-deploy.table.type": "Typ",
+  "cloudflare-deploy.table.branch": "Branch",
+  "cloudflare-deploy.table.actions": "Aktionen",
+  "cloudflare-deploy.type.worker": "Worker",
+  "cloudflare-deploy.type.pages": "Pages",
+  "cloudflare-deploy.button.deploy": "Deployen",
+  "cloudflare-deploy.button.cancel": "Abbrechen",
+  "cloudflare-deploy.button.confirm": "Bestätigen",
+  "cloudflare-deploy.dialog.title": "Deployment bestätigen",
+  "cloudflare-deploy.dialog.body": "Möchten Sie wirklich ein Deployment für {name} auslösen?",
+  "cloudflare-deploy.alert.success": "Deployment erfolgreich ausgelöst",
+  "cloudflare-deploy.alert.error": "Deployment konnte nicht ausgelöst werden",
+  "cloudflare-deploy.loading": "Laden...",
+  "cloudflare-deploy.no-instances": "Keine Instanzen konfiguriert",
+  "cloudflare-deploy.branch.default": "Standard"
+}

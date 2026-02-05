@@ -38,7 +38,7 @@ export interface Strapi {
 
 const service = ({ strapi }: { strapi: Strapi }) => ({
   getConfig(): PluginConfig {
-    return strapi.config.get('plugin::cloudflare-build') as PluginConfig;
+    return strapi.config.get('plugin::cloudflare-deploy') as PluginConfig;
   },
 
   getInstances(): Instance[] {
@@ -97,14 +97,11 @@ const service = ({ strapi }: { strapi: Strapi }) => ({
   },
 
   async triggerPagesDeploy(
-    config: PluginConfig,
+    _config: PluginConfig,
     instance: InstanceConfig & { type: 'pages' }
   ): Promise<TriggerResult> {
     const response = await fetch(instance.deployHookUrl, {
       method: 'POST',
-      headers: {
-        Authorization: `Bearer ${config.apiToken}`,
-      },
     });
 
     const data = (await response.json()) as CloudflarePagesDeployResponse;

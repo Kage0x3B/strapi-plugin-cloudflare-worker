@@ -1,0 +1,21 @@
+{
+  "cloudflare-deploy.plugin.name": "Cloudflare Deploy",
+  "cloudflare-deploy.page.title": "Despliegues de Cloudflare",
+  "cloudflare-deploy.page.subtitle": "Activar despliegues para tus Workers y Pages de Cloudflare",
+  "cloudflare-deploy.table.name": "Nombre",
+  "cloudflare-deploy.table.type": "Tipo",
+  "cloudflare-deploy.table.branch": "Rama",
+  "cloudflare-deploy.table.actions": "Acciones",
+  "cloudflare-deploy.type.worker": "Worker",
+  "cloudflare-deploy.type.pages": "Pages",
+  "cloudflare-deploy.button.deploy": "Desplegar",
+  "cloudflare-deploy.button.cancel": "Cancelar",
+  "cloudflare-deploy.button.confirm": "Confirmar",
+  "cloudflare-deploy.dialog.title": "Confirmar despliegue",
+  "cloudflare-deploy.dialog.body": "¿Estás seguro de que quieres activar un despliegue para {name}?",
+  "cloudflare-deploy.alert.success": "Despliegue activado con éxito",
+  "cloudflare-deploy.alert.error": "Error al activar el despliegue",
+  "cloudflare-deploy.loading": "Cargando...",
+  "cloudflare-deploy.no-instances": "No hay instancias configuradas",
+  "cloudflare-deploy.branch.default": "predeterminado"
+}

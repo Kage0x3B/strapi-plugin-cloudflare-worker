@@ -15,7 +15,7 @@ export interface Context {
 
 const controller = ({ strapi }: { strapi: Strapi }) => ({
   async index(ctx: Context) {
-    const instances = strapi.plugin('cloudflare-build').service('service').getInstances();
+    const instances = strapi.plugin('cloudflare-deploy').service('service').getInstances();
     ctx.body = { instances };
   },
 
@@ -27,7 +27,7 @@ const controller = ({ strapi }: { strapi: Strapi }) => ({
     }
 
     try {
-      const result = await strapi.plugin('cloudflare-build').service('service').triggerDeployment(id);
+      const result = await strapi.plugin('cloudflare-deploy').service('service').triggerDeployment(id);
       ctx.body = result;
     } catch (error) {
       const message = error instanceof Error ? error.message : 'Failed to trigger deployment';

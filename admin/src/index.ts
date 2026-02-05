@@ -9,7 +9,7 @@ export default {
       icon: PluginIcon,
       intlLabel: {
         id: `${PLUGIN_ID}.plugin.name`,
-        defaultMessage: 'Cloudflare Build',
+        defaultMessage: 'Cloudflare Deploy',
       },
       Component: async () => {
         const { App } = await import('./pages/App');

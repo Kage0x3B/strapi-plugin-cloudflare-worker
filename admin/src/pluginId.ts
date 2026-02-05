@@ -1,1 +1,1 @@
-export const PLUGIN_ID = 'cloudflare-build';
+export const PLUGIN_ID = 'cloudflare-deploy';
