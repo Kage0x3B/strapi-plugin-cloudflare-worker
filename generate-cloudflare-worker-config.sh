@@ -134,7 +134,7 @@ select_worker() {
         echo
 
         local choice
-        read -p "Enter number (1-$WORKERS_COUNT): " choice
+        read -p "Enter number (1-$WORKERS_COUNT): " choice < /dev/tty
 
         if ! [[ "$choice" =~ ^[0-9]+$ ]] || [ "$choice" -lt 1 ] || [ "$choice" -gt "$WORKERS_COUNT" ]; then
             error "Invalid selection"
@@ -201,7 +201,7 @@ select_trigger() {
         echo
 
         local choice
-        read -p "Enter number (1-$TRIGGERS_COUNT): " choice
+        read -p "Enter number (1-$TRIGGERS_COUNT): " choice < /dev/tty
 
         if ! [[ "$choice" =~ ^[0-9]+$ ]] || [ "$choice" -lt 1 ] || [ "$choice" -gt "$TRIGGERS_COUNT" ]; then
             error "Invalid selection"
@@ -243,8 +243,8 @@ header "Cloudflare Worker Configuration"
 check_dependencies
 
 echo
-read -p "Cloudflare Account ID: " CF_ACCOUNT_ID
-read -sp "Cloudflare API Token: " CF_API_TOKEN
+read -p "Cloudflare Account ID: " CF_ACCOUNT_ID < /dev/tty
+read -p "Cloudflare API Token: " CF_API_TOKEN < /dev/tty
 echo
 echo
 
