@@ -5,6 +5,8 @@ A plugin to trigger Cloudflare Worker and Pages builds from Strapi.
 [![npm version](https://img.shields.io/npm/v/strapi-plugin-cloudflare-deploy.svg?style=for-the-badge)](https://www.npmjs.com/package/strapi-plugin-cloudflare-deploy)
 [![Strapi v5](https://img.shields.io/badge/Strapi-v5-4945ff.svg?style=for-the-badge)](https://strapi.io)
 
+> **Note:** This plugin is inspired by [strapi-plugin-cloudflare-pages](https://github.com/sarhugo/strapi-plugin-cloudflare-pages). This version adds support for the newer Cloudflare Workers (in addition to Pages) and is built for Strapi v5.
+
 ## Features
 
 - Trigger Cloudflare Workers builds via API
